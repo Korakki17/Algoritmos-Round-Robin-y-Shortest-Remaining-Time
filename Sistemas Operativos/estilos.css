@@ -1,0 +1,126 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b0c10;
+  color: #c5c6c7;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #66fcf1;
+}
+
+.control-panel {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+button {
+  background: #45a29e;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.2s;
+}
+button:hover {
+  background: #66fcf1;
+  color: #0b0c10;
+}
+
+select {
+  padding: 6px;
+  border-radius: 4px;
+  background: #1f2833;
+  color: #fff;
+  border: 1px solid #45a29e;
+}
+
+/* === VISUALIZADOR === */
+.visual-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  gap: 30px;
+}
+
+.queue-container, .cpu-container, .finished-container {
+  flex: 1;
+  background: #1f2833;
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 200px;
+  text-align: center;
+}
+
+.queue, .cpu, .finished {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.proceso {
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #0b0c10;
+  background: #66fcf1;
+  width: 60px;
+  transition: transform 0.5s ease;
+}
+
+.proceso.ejecutando {
+  background: #45a29e;
+  transform: scale(1.2);
+}
+
+.proceso.terminado {
+  background: #c5c6c7;
+  color: #1f2833;
+}
+
+/* === GANTT === */
+.gantt-container {
+  background: #1f2833;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+.gantt {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  white-space: nowrap;
+  border: 1px solid #45a29e;
+  padding: 10px;
+  border-radius: 6px;
+  height: 60px;
+}
+
+.gantt-block {
+  display: inline-block;
+  height: 40px;
+  min-width: 40px;
+  line-height: 40px;
+  color: #0b0c10;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-right: 5px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.panel-resultados {
+  margin-top: 25px;
+  background: #1f2833;
+  padding: 15px;
+  border-radius: 8px;
+}

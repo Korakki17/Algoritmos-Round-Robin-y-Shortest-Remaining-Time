@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Planificación de Procesos</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <h1> Simulador de Planificación de Procesos</h1>
+
+  <section class="control-panel">
+    <label for="algoritmo">Algoritmo:</label>
+    <select id="algoritmo">
+      <option value="RR">Round Robin</option>
+      <option value="SRTF">Shortest Remaining Time First</option>
+    </select>
+
+    <button id="btnIniciar">▶ Iniciar</button>
+    <button id="btnDetener">⏸ Detener</button>
+  </section>
+
+  <section class="visual-container">
+    <div class="queue-container">
+      <h2>Cola de Listos</h2>
+      <div id="cola" class="queue"></div>
+    </div>
+
+    <div class="cpu-container">
+      <h2>CPU</h2>
+      <div id="cpu" class="cpu"></div>
+    </div>
+
+    <div class="finished-container">
+      <h2>Procesos Terminados</h2>
+      <div id="terminados" class="finished"></div>
+    </div>
+  </section>
+
+  
+  <section class="gantt-container">
+    <h2>Diagrama de Gantt</h2>
+    <div id="gantt" class="gantt"></div>
+  </section>
+
+  <section class="panel-resultados">
+    <h2>Resultados</h2>
+    <pre id="resultados"></pre>
+  </section>
+
+  <script src="Round_robin.js"></script>
+  <script src="Shortest_remaining_time_First.js"></script>
+  <script src="visualizer.js"></script>
+</body>
+</html>
